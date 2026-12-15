@@ -1,7 +1,7 @@
 {
- "version": "2.7.0",
- "changelog": "v2.7：软件内更新上线——打开软件数据过期自动刷新、顶栏「立即更新」、程序自更新（检查新版→下载校验→重启生效→失败自动回滚），不再需要重新下载整包。",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.7.0.zip",
- "package_sha256": "81411801eb0169276899d822691dcd4bc7877e079323bdf225174a5c1aa427fd",
- "package_size": 340618
+ "version": "2.8.0",
+ "changelog": "v2.8.0 性能升级：默认开GPU（软件渲染自动降档）、地球仪/光环懒加载、非当前页暂停动画、刷新移后台线程、聚类缓存、跑马灯/监控降频、顶栏fps与refresh耗时埋点",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.8.0.zip",
+ "package_sha256": "bd88a145dba213c5ee805ec2ebb86c25886a2c17dab8a35541177d4b28477cb2",
+ "package_size": 345205
 }
