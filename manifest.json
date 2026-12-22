@@ -1,7 +1,7 @@
 {
- "version": "2.9.4",
- "changelog": "v2.9.4：Keenable 第三层传感器接入（扫盲区+正文补强，无key走公开档，顶栏✧Keenable可填本地key）；首见台账上线（各层首见/领先时长，设置面板可看层产出）；透明二次元感UI（毛玻璃半透明面板、清透青/樱粉/淡紫点缀、暗面淡紫行与意味着金色行区分、卡片板块色左缘）；deepfetch正文不足400字时Keenable回退补强。",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.4.zip",
- "package_sha256": "ff7779d5d98e1e2ed48a1a03cc85aee9b9354422a3733ccb843130ef2f0bb6b7",
- "package_size": 367495
+ "version": "2.9.5",
+ "changelog": "v2.9.5：全 UI 透明二次元化（统一主题令牌 theme.py，情报/对比/监控/流场/地球仪/眼线/详情/对话框/全部控件毛玻璃半透明+青樱粉淡紫点缀，深昼双主题；金色只留意味着）；删除光环页及 haloflux 嵌入资源（7.6MB，含商用禁止第三方代码一并去除）；核心功能逻辑不动。",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.5.zip",
+ "package_sha256": "bd280d7e3773421e937086cd37be56d7b2fd2359031966b1326da8507a9102b9",
+ "package_size": 301791
 }
