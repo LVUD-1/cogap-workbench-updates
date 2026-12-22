@@ -1,7 +1,8 @@
 {
- "version": "2.9.7",
- "changelog": "v2.9.7 紧急修复更新失败：星璃立绘改为内嵌代码（旧版更新白名单不放行图片文件导致 v2.9.6 整包被拒），其余同 v2.9.6：星璃看板娘人格+气泡绑真实数据+聊天双层大脑（GitHub Models 即时大脑，顶栏 Keenable 设置里填 GitHub PAT；喊本体走星璃信箱）+动态立绘（呼吸浮动/星尘/光球光晕/视差/弹跳，可拖可藏）+空状态星璃。Live2D 模型制作中，当前为动态立绘模式。",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.7.zip",
- "package_sha256": "7c9f774f386ece7f1a5b4d99cb669b4c585d5efc19db59e8caaa8f7aa2922a6b",
- "package_size": 571582
+ "version": "2.9.8",
+ "changelog": "v2.9.8 星璃真Live2D自有模型+Q版双形态心情/指令转换+全息数据层+无边框+星璃色板统一UI（需先升2.9.7）",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.8.zip",
+ "package_sha256": "7ba9db9145cf0836ac72cf509dcf9e4b7f48544ca6e91aecdd110b4454e5d7ae",
+ "package_size": 4274536,
+ "min_version": "2.9.7"
 }
