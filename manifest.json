@@ -1,8 +1,8 @@
 {
- "version": "3.0.2",
- "changelog": "v3.0.2 星璃嘴部重做全身入框 LLM实时台词 双形态声音 主人称呼 主动邀玩 跟随移动 精细模型 JSON容错",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.2.zip",
- "package_sha256": "b428e6dc94dc2088873be47b4c71995e579c80568e971df9f124fe9e9046e483",
- "package_size": 3660726,
+ "version": "3.0.3",
+ "changelog": "v3.0.3 星璃真人声音修复(去break空音频/Q版云夏萌音/分句变调) 动作触发钩子修复 34套自娱动作正面看主人",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.3.zip",
+ "package_sha256": "0abd356f7c446bb39e293c236b4016a95ef619af177477072611886a07892883",
+ "package_size": 3662319,
  "min_version": "2.9.7"
 }
