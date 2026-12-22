@@ -1,8 +1,8 @@
 {
- "version": "3.0.3",
- "changelog": "v3.0.3 星璃真人声音修复(去break空音频/Q版云夏萌音/分句变调) 动作触发钩子修复 34套自娱动作正面看主人",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.3.zip",
- "package_sha256": "0abd356f7c446bb39e293c236b4016a95ef619af177477072611886a07892883",
- "package_size": 3662319,
+ "version": "3.0.4",
+ "changelog": "v3.0.4 Kokoro本地真人语音+语音队列打断+真身体动作",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.4.zip",
+ "package_sha256": "d30bfe9415e816c36bc68a723c13c9423c6d085c86a2b84183bf7244cddffcca",
+ "package_size": 3665981,
  "min_version": "2.9.7"
 }
