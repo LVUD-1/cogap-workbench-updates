@@ -1,7 +1,7 @@
 {
- "version": "2.9.3",
- "changelog": "v2.9.3 AI一手信息源：AI News/HF Papers/arXiv cs.AI/LMArena更新信号接采集器，The Batch/alphaXiv/Artificial Analysis进眼线页",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.3.zip",
- "package_sha256": "d6ae877d85aad2591b44744a45366deefb473ab28376e9a253b8bdff73047fb7",
- "package_size": 358432
+ "version": "2.9.4",
+ "changelog": "v2.9.4：Keenable 第三层传感器接入（扫盲区+正文补强，无key走公开档，顶栏✧Keenable可填本地key）；首见台账上线（各层首见/领先时长，设置面板可看层产出）；透明二次元感UI（毛玻璃半透明面板、清透青/樱粉/淡紫点缀、暗面淡紫行与意味着金色行区分、卡片板块色左缘）；deepfetch正文不足400字时Keenable回退补强。",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.4.zip",
+ "package_sha256": "ff7779d5d98e1e2ed48a1a03cc85aee9b9354422a3733ccb843130ef2f0bb6b7",
+ "package_size": 367495
 }
