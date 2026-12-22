@@ -1,8 +1,8 @@
 {
- "version": "3.0.0",
- "changelog": "v3.0.0 真毛玻璃透明：面板alpha大幅降低+预渲染星尘星云流线背景透出，深昼双主题；含v2.9.9星璃放大与口型修复",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.0.zip",
- "package_sha256": "a6885ccc833dae4d42ef7a71f4ea746bdc8d4a363e2377182071230b2781d2d2",
- "package_size": 4276010,
+ "version": "3.0.1",
+ "changelog": "v3.0.1 星璃动作加量27套+声音(晓伊在线音色纯标准库直连,无网降Windows本地,设置可开关选音色调语速音调,口型打字同步)+大小形态可拖动(拎起反应放下落定位置记忆)",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.1.zip",
+ "package_sha256": "50edbec6cb12f121a39a203bceea1d7c8e651dc095f47e92395e289c5509089e",
+ "package_size": 4291890,
  "min_version": "2.9.7"
 }
