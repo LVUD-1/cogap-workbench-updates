@@ -1,7 +1,7 @@
 {
- "version": "2.9.1",
- "changelog": "v2.9.1：白金+鲜红配色（银白面板层级、鲜红主强调；金色保留暗面/意味着解读，青色保留状态与板块数据色）",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.1.zip",
- "package_sha256": "648d7eecbe03f99b387c48c111b7257ca619b51cee8c59ae99bbe2c04ec46fbd",
- "package_size": 348475
+ "version": "2.9.2",
+ "changelog": "v2.9.2：新增「眼线」页——13条眼线渠道清单（免费额度爆料/赏金内部/跨境卖家/付费社群），每条写明怎么进、门槛费用、能拿到什么、时效与暗面；数据存 eyelines.yaml 可改配置更新，status 自己维护已安插/未安插",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.2.zip",
+ "package_sha256": "069c9a89138b948d79cf954e1890e76a4ce50d7efd58494e9fbcd97609adea88",
+ "package_size": 355729
 }
