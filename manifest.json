@@ -1,8 +1,8 @@
 {
- "version": "2.9.8",
- "changelog": "v2.9.8 星璃真Live2D自有模型+Q版双形态心情/指令转换+全息数据层+无边框+星璃色板统一UI（需先升2.9.7）",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.8.zip",
- "package_sha256": "7ba9db9145cf0836ac72cf509dcf9e4b7f48544ca6e91aecdd110b4454e5d7ae",
- "package_size": 4274536,
+ "version": "2.9.9",
+ "changelog": "v2.9.9 修复星璃忽然放大（fit缩放重复计算）+口型幅度平滑自然",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.9.zip",
+ "package_sha256": "25d60e5929d9ee715fdd70edaa1ee70922413512620ccf93baa64669beb3271b",
+ "package_size": 4274710,
  "min_version": "2.9.7"
 }
