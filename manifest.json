@@ -1,7 +1,7 @@
 {
- "version": "2.9.5",
- "changelog": "v2.9.5：全 UI 透明二次元化（统一主题令牌 theme.py，情报/对比/监控/流场/地球仪/眼线/详情/对话框/全部控件毛玻璃半透明+青樱粉淡紫点缀，深昼双主题；金色只留意味着）；删除光环页及 haloflux 嵌入资源（7.6MB，含商用禁止第三方代码一并去除）；核心功能逻辑不动。",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.5.zip",
- "package_sha256": "bd280d7e3773421e937086cd37be56d7b2fd2359031966b1326da8507a9102b9",
- "package_size": 301791
+ "version": "2.9.6",
+ "changelog": "v2.9.6 星璃看板娘上线：人格（元气毒舌小参谋）+气泡绑真实数据+聊天双层大脑（GitHub Models 即时大脑，顶栏 Keenable 设置里填 GitHub PAT；喊本体走星璃信箱）+动态立绘（呼吸浮动/星尘/光球光晕/视差/弹跳，可拖可藏）+空状态星璃。Live2D 模型槽已预留，模型文件待授权后接入，当前为动态立绘模式。",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.6.zip",
+ "package_sha256": "877dd11017b9f5ecf23e717ce7057d414cc6983ede1e363b186a87f360f822f6",
+ "package_size": 560573
 }
