@@ -1,8 +1,8 @@
 {
- "version": "3.0.4",
- "changelog": "v3.0.4 Kokoro本地真人语音+语音队列打断+真身体动作",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.4.zip",
- "package_sha256": "d30bfe9415e816c36bc68a723c13c9423c6d085c86a2b84183bf7244cddffcca",
- "package_size": 3665981,
+ "version": "3.0.5",
+ "changelog": "v3.0.5 默认在线晓伊云夏移除Kokoro+可选CosyVoice2/Qwen3-TTS API",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.5.zip",
+ "package_sha256": "be2b80169f80cd6df66188ff4d8477b1c503e6784d2688ce7e52d73ac6f1d691",
+ "package_size": 3664491,
  "min_version": "2.9.7"
 }
