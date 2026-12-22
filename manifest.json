@@ -1,8 +1,8 @@
 {
- "version": "3.0.1",
- "changelog": "v3.0.1 星璃动作加量27套+声音(晓伊在线音色纯标准库直连,无网降Windows本地,设置可开关选音色调语速音调,口型打字同步)+大小形态可拖动(拎起反应放下落定位置记忆)",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.1.zip",
- "package_sha256": "50edbec6cb12f121a39a203bceea1d7c8e651dc095f47e92395e289c5509089e",
- "package_size": 4291890,
+ "version": "3.0.2",
+ "changelog": "v3.0.2 星璃嘴部重做全身入框 LLM实时台词 双形态声音 主人称呼 主动邀玩 跟随移动 精细模型 JSON容错",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.2.zip",
+ "package_sha256": "b428e6dc94dc2088873be47b4c71995e579c80568e971df9f124fe9e9046e483",
+ "package_size": 3660726,
  "min_version": "2.9.7"
 }
