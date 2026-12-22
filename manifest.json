@@ -1,7 +1,7 @@
 {
- "version": "2.9.6",
- "changelog": "v2.9.6 星璃看板娘上线：人格（元气毒舌小参谋）+气泡绑真实数据+聊天双层大脑（GitHub Models 即时大脑，顶栏 Keenable 设置里填 GitHub PAT；喊本体走星璃信箱）+动态立绘（呼吸浮动/星尘/光球光晕/视差/弹跳，可拖可藏）+空状态星璃。Live2D 模型槽已预留，模型文件待授权后接入，当前为动态立绘模式。",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.6.zip",
- "package_sha256": "877dd11017b9f5ecf23e717ce7057d414cc6983ede1e363b186a87f360f822f6",
- "package_size": 560573
+ "version": "2.9.7",
+ "changelog": "v2.9.7 紧急修复更新失败：星璃立绘改为内嵌代码（旧版更新白名单不放行图片文件导致 v2.9.6 整包被拒），其余同 v2.9.6：星璃看板娘人格+气泡绑真实数据+聊天双层大脑（GitHub Models 即时大脑，顶栏 Keenable 设置里填 GitHub PAT；喊本体走星璃信箱）+动态立绘（呼吸浮动/星尘/光球光晕/视差/弹跳，可拖可藏）+空状态星璃。Live2D 模型制作中，当前为动态立绘模式。",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-2.9.7.zip",
+ "package_sha256": "7c9f774f386ece7f1a5b4d99cb669b4c585d5efc19db59e8caaa8f7aa2922a6b",
+ "package_size": 571582
 }
