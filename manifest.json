@@ -1,8 +1,8 @@
 {
- "version": "3.0.6",
- "changelog": "v3.0.6 逐句情绪(十种标签/表情动作语调/气泡同步)+陪伴记忆(记住/忘掉/设置删除,只存本机)+时段氛围(昼夕夜星云,可关)+逐句语音队列(首句先播/失败跳过)",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.6.zip",
- "package_sha256": "6b897160c41c5c8dac7b6802a9dd1f21341d49f8a2fd9b0a63b7a6b67b4cc064",
- "package_size": 3677987,
+ "version": "3.0.7",
+ "changelog": "v3.0.7 语音严格串行不重叠（MCI状态轮询+时长下限+单路锁），模型降叠加参数钳位防姿态扭曲",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.7.zip",
+ "package_sha256": "94f64f8e4c74399aa05b04dfaffd5dd16e0700da3bf1d06cec233bfbb9fc31de",
+ "package_size": 3680127,
  "min_version": "2.9.7"
 }
