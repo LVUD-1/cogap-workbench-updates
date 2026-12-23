@@ -1,8 +1,8 @@
 {
- "version": "3.0.7",
- "changelog": "v3.0.7 语音严格串行不重叠（MCI状态轮询+时长下限+单路锁），模型降叠加参数钳位防姿态扭曲",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.7.zip",
- "package_sha256": "94f64f8e4c74399aa05b04dfaffd5dd16e0700da3bf1d06cec233bfbb9fc31de",
- "package_size": 3680127,
+ "version": "3.0.8",
+ "changelog": "v3.0.8 有意义动作重做（挥手/鞠躬/托腮/庆祝/邀玩/撒娇/警报/哈欠/害羞/叉腰/转圈，删鬼畜抖动）+走路步态跟随移动+大小恒定去缩放脉动",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.8.zip",
+ "package_sha256": "5ad8a95af07e387e678b835977cbbde624086656cf769a09f09bf4b50091b98e",
+ "package_size": 3680562,
  "min_version": "2.9.7"
 }
