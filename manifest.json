@@ -1,8 +1,7 @@
 {
- "version": "3.0.8",
- "changelog": "v3.0.8 有意义动作重做（挥手/鞠躬/托腮/庆祝/邀玩/撒娇/警报/哈欠/害羞/叉腰/转圈，删鬼畜抖动）+走路步态跟随移动+大小恒定去缩放脉动",
- "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.0.8.zip",
- "package_sha256": "5ad8a95af07e387e678b835977cbbde624086656cf769a09f09bf4b50091b98e",
- "package_size": 3680562,
- "min_version": "2.9.7"
+ "version": "3.1.0",
+ "changelog": "v3.1.0 拉取再提速：采集20线程+慢源先跑、Keenable查询并行（并发6）、HN头条改Algolia一次请求、连续失败源熔断短超时探活、全局连接复用；正文流式截断抓取（768KB/9s截止）+16线程；drift/velocity/deepfetch超时收紧并发提升。含v3.0.9全部提速。实测采集约38s→25s、准备约26s→22s（本机同起始库A/B）",
+ "package_url": "https://raw.githubusercontent.com/LVUD-1/cogap-workbench-updates/main/cogap-code-3.1.0.zip",
+ "package_sha256": "faf87617ffa29419eee5478b7f028702a65a53204ce3b176da551d00fac4e57d",
+ "package_size": 3688674
 }
